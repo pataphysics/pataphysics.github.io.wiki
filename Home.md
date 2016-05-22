@@ -1,2 +1,2 @@
-Welcome to the pataphysics.gitub.io wiki!
+Welcome to the pataphysics.github.io wiki!
 
